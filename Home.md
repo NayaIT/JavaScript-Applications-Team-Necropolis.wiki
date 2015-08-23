@@ -1,4 +1,4 @@
-# 
+#JavaScript Applications: Teamwork Assignment#
 
 #Project Description#
 
@@ -89,8 +89,6 @@ If you have a chance, time and a suitable situation, you might add some of the f
     * Provide a link for the github repository of your application
     * Host your application on a server, and provide a link
         * You can host your application on http://appharbor.com, http://heroku.com or just use the http://rawgit.com
-
-#JavaScript Applications: Teamwork Assignment#
 
 #Public Project Defense# 
 
