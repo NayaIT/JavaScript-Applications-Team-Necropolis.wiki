@@ -1,4 +1,4 @@
-#JavaScript Applications: Teamwork Assignment
+# 
 
 #Project Description#
 
@@ -90,7 +90,9 @@ If you have a chance, time and a suitable situation, you might add some of the f
     * Host your application on a server, and provide a link
         * You can host your application on http://appharbor.com, http://heroku.com or just use the http://rawgit.com
 
-### Public Project Defense
+#JavaScript Applications: Teamwork Assignment#
+
+#Public Project Defense# 
 
 Each team will have to deliver a public defense of its work to the other students and trainers. You will have only 10 minutes for the following:
 
